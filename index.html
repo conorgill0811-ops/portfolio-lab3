@@ -362,9 +362,9 @@
             <div>
               <h3>Duskbound</h3>
               <p class="muted">A tactical browser roguelike with branching routes, collectible relics, and dice-based combat.</p>
-              <div class="buttons"><a class="button primary" href="https://conorgill0811-ops.github.io/AIgameproject/">Play it</a><a class="button" href="https://github.com/conorgill0811-ops/AIgameproject/blob/main/Duskbound-Submission.zip">Project files and gameplay clip</a><a class="button" href="https://github.com/conorgill0811-ops/AIgameproject/blob/main/PLAYTEST_FIX_LOG.md">Playtest and fix log</a></div>
+              <div class="buttons"><a class="button primary" href="https://conorgill0811-ops.github.io/AIgameproject/">Play it</a><a class="button" href="duskbound-gameplay.html">Watch gameplay (24 seconds)</a><a class="button" href="https://github.com/conorgill0811-ops/AIgameproject/blob/main/Duskbound-Submission.zip">Download project evidence</a><a class="button" href="https://github.com/conorgill0811-ops/AIgameproject/blob/main/PLAYTEST_FIX_LOG.md">Playtest and fix log</a></div>
               <ol class="pipeline"><li>Game design document</li><li>Agent tasks</li><li>One-shot v1</li><li>Playtests</li><li>Final build</li></ol>
-              <details><summary>Read case study</summary><p>Duskbound is a browser-based fantasy roguelike built around two decisions: which route to take through three acts and how to respond to the enemy’s next move. I wanted the map to make route selection matter and combat to give players enough information to plan around dice rolls. The game design document captures those requirements. The agent task list breaks the design into work on navigation, turn-based combat, the interface, and verification. I used a single implementation prompt to get the first playable version and kept that build in the submission archive for comparison.</p>
+              <details><summary>Read case study</summary><p>Duskbound is a browser-based fantasy roguelike built around two decisions: which route to take through three acts and how to respond to the enemy’s next move. I wanted the map to make route selection matter and combat to give players enough information to plan around dice rolls. The game design document captures those requirements. I used a single implementation prompt to get the first playable version, which is preserved in the submission archive. The retrospective agent task checklist documents the work on navigation, turn-based combat, the interface, and verification.</p>
 <h4>AI Use</h4><p>Codex generated the first build, implemented revisions, and ran regression checks. I set the game’s direction, played it, and turned what felt confusing into concrete requests. In the first map, each level connected to every option on the next level, which made choosing a lane feel inconsequential. I asked for connected routes that constrain the next choice. I also asked for the enemy forecast to show the upcoming attack bonus, damage dice, and damage type, and for the player’s own dice to appear in the combat arena.</p>
 <p>One playtest exposed a feedback bug: Parry took eight health points off the enemy, but the interface flashed “Miss.” The final version shows the riposte damage so the player can tell what happened. A second tester found combat controls awkward, so End Turn moved under the round number. The fix log records that feedback alongside the agent’s separate verification.</p>
 <h4>What I’d do next</h4><p>I’d have new players narrate their first combat encounter and use their reactions to improve how the game teaches the forecast and the turn order.</p></details>
@@ -538,6 +538,19 @@
             <span class="status">Exam passed · December 2026</span>
           </div>
         </article>
+      </div>
+    </section>
+    <section id="changelog">
+      <div class="container">
+        <details>
+          <summary>Portfolio change log</summary>
+          <ul>
+            <li>Featured Duskbound with a playable build, gameplay clip, case study, submission archive, and playtest log.</li>
+            <li>Added AI 101 case studies for Fawkes, Iris, the Alvernia redesign, and the Japan Virtual Tour.</li>
+            <li>Added an About &amp; AI Use statement and the EC-Council SCE exam result.</li>
+            <li>Made the navigation visible on phones and added keyboard focus styles and descriptive image alternatives.</li>
+          </ul>
+        </details>
       </div>
     </section>
   </main>
